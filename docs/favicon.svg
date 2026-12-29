@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#e1fa8f"/><stop offset="1" stop-color="#7add92"/></linearGradient></defs>
-  <rect x="3" y="3" width="58" height="58" rx="13" fill="#0c201a" stroke="#85c7a6" stroke-width="2"/>
-  <path d="M32 9 52 21v23L32 55 12 44V21Z" fill="none" stroke="#254a3b" stroke-width="2"/>
-  <path d="M32 17c-4 0-5 5-6 10l-8-7-3 5 10 12-3 9 6 3 6-10 10-3 5-8-6-4-7 6-1-8c0-3-1-5-3-5Z" fill="url(#g)"/>
-  <path d="M20 46 44 18" stroke="#0c201a" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9e1aa"/><stop offset="1" stop-color="#c6934b"/></linearGradient></defs>
+<rect x="3" y="3" width="58" height="58" rx="8" fill="#101b11" stroke="#c6a368" stroke-width="2"/>
+<path d="M32 9 52 21v23L32 55 12 44V21Z" fill="#16281b" stroke="#6e7652" stroke-width="1"/>
+<path d="M15 20h20v7h-5v12c0 6-4 10-10 10h-5v-7h4c3 0 4-2 4-5V27h-8Zm24 0h10v7h-2v15h2v7H37v-7h3V27h-1Z" fill="url(#g)"/>
+<path d="M11 53l42-42" stroke="#d7b87f" stroke-width="1" opacity=".4"/>
 </svg>
