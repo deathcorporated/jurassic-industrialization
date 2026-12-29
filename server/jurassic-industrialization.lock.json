@@ -1,0 +1,586 @@
+{
+  "name": "Jurassic Industrialization",
+  "version": "3.1.7-jurassic-industrialization-r1",
+  "minecraft": "1.20.1",
+  "forge": "47.4.32",
+  "java": 17,
+  "base_client": {
+    "name": "JurassicWorldRebirth-[3.1.7].mrpack",
+    "filename": "JurassicWorldRebirth-[3.1.7].mrpack",
+    "size": 38722334,
+    "hashes": {
+      "sha1": "fd84db4c1168a4430768513cc8378bd74eab59e3",
+      "sha256": "b0aa644de2bca811dee574d4c264ab564068634dc5c24af8b74b20e566cd052d",
+      "sha512": "19b0e21c509b2cc7a0c2bec0956dd2a50500152c67e7b56de10199b28c7918f00c41f9426bc27a32bde40636d693a8bef07e33434eda62c8ccf8d4e3ad4008a4"
+    },
+    "url": "https://cdn.modrinth.com/data/KAHPQKKT/versions/XXhLNGdi/JurassicWorldRebirth-%5B3.1.7%5D.mrpack",
+    "page": "https://modrinth.com/modpack/jurassic-world-rebirth/version/3.1.7"
+  },
+  "base_server": {
+    "name": "JurassicWorldRebirth-Server-3.1.7.zip",
+    "filename": "JurassicWorldRebirth-Server-3.1.7.zip",
+    "size": 163697328,
+    "hashes": {
+      "sha1": "372a467bb26ffe60389278d666c7560efe16cad8",
+      "sha256": "063c29def32cf21cbdde444fb31aba137b5084a0bef31a04b97d9b6f95709d76",
+      "sha512": "45ff19f6dc4581594088aade7d395487017f01b1c6011bffd605e6daebabce78e3094a1c4d0474be566100deb7f12933857c86766784b887f81d15c179901831"
+    },
+    "url": "https://www.curseforge.com/api/v1/mods/245630/files/10628099/download",
+    "page": "https://www.curseforge.com/minecraft/modpacks/jurassic-world-rebirth/files/10628099"
+  },
+  "additions": [
+    {
+      "name": "Applied Energistics 2",
+      "filename": "appliedenergistics2-forge-15.4.12.jar",
+      "size": 8501298,
+      "hashes": {
+        "sha1": "4e81984691e35c729880a11f72deb52dcc74d41f",
+        "sha256": "b9c5928893a20d3feb0b4393e2c23d756a16d9abee24d9c14c98e6096d53844d",
+        "sha512": "16c00668c82fc77d166f2917e38e940ef85bb80b05307c0da5d8ecd9f1de9dfb01c7d8fab32da84df1707c4eb3b5993634e794143243694ab66ae59289530457"
+      },
+      "source": "Modrinth",
+      "page": "https://modrinth.com/version/QRpVsqDI",
+      "project_id": "XxWD5pD3",
+      "version_id": "QRpVsqDI",
+      "mods": [
+        {
+          "id": "ae2",
+          "version": "15.4.12"
+        }
+      ],
+      "mod_dependencies": {
+        "ae2": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47.1.3,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20.1,1.20.2)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "guideme",
+            "mandatory": true,
+            "versionRange": "[20.1.7,20.2.0)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "jei",
+            "mandatory": false,
+            "versionRange": "[15.0.0,16.0.0)",
+            "ordering": "AFTER",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "theoneprobe",
+            "mandatory": false,
+            "versionRange": "[1.20.0,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "jade",
+            "mandatory": false,
+            "versionRange": "[11.0.0,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Modrinth API sha1+sha512 verified; sha256 computed",
+      "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/QRpVsqDI/appliedenergistics2-forge-15.4.12.jar"
+    },
+    {
+      "name": "GuideME",
+      "filename": "guideme-20.1.15.jar",
+      "size": 9414827,
+      "hashes": {
+        "sha1": "3d432fc99cefcfd17a12635d2d220f09a069f1c7",
+        "sha256": "cf8052ab3da121012efc59a20e731c24bfe7488dfa556c9b88809f42dea3b24a",
+        "sha512": "c08f2ab76b4442a5fcdd19c7ddc6e2a4c74469fd96844d2f868f2fb18517aced97bf40032c3036f7ca4b094de1ded9e3dab57924a49f3a3d499b61a0ecc2a9cc"
+      },
+      "source": "Modrinth",
+      "page": "https://modrinth.com/version/i7Tp1AHw",
+      "project_id": "Ck4E7v7R",
+      "version_id": "i7Tp1AHw",
+      "mods": [
+        {
+          "id": "guideme",
+          "version": "20.1.15"
+        }
+      ],
+      "mod_dependencies": {
+        "guideme": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47.1.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20.1]",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Modrinth API sha1+sha512 verified; sha256 computed",
+      "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar"
+    },
+    {
+      "name": "Industrial Foregoing",
+      "filename": "industrial-foregoing-1.20.1-3.5.22.jar",
+      "size": 4621983,
+      "hashes": {
+        "sha1": "2df8bbdbfa832ae1069e5173e58d3f2e0877d854",
+        "sha256": "9220ddde2c259c8dfa5c05ad23b26650dc9b2f3048c4aca3b1d9d6f4cd211f3d",
+        "sha512": "e6942565c776f55e93f5d466886a66ef5744e3ddc4c0810c7daf396c6143f21966679e06c947a9536af08886f4d44d00a8b36b1e58742241f732821595495447"
+      },
+      "source": "Modrinth",
+      "page": "https://modrinth.com/version/5XXYqEMK",
+      "project_id": "lWxpUd04",
+      "version_id": "5XXYqEMK",
+      "mods": [
+        {
+          "id": "industrialforegoing",
+          "version": "${file.jarVersion}"
+        }
+      ],
+      "mod_dependencies": {
+        "industrialforegoing": [
+          {
+            "modId": "titanium",
+            "mandatory": true,
+            "versionRange": "[3.8.32,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47.0.19,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "jei",
+            "mandatory": false,
+            "versionRange": "[9.7.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Modrinth API sha1+sha512 verified; sha256 computed",
+      "url": "https://cdn.modrinth.com/data/lWxpUd04/versions/5XXYqEMK/industrial-foregoing-1.20.1-3.5.22.jar"
+    },
+    {
+      "name": "Titanium",
+      "filename": "titanium-1.20.1-3.8.34.jar",
+      "size": 622073,
+      "hashes": {
+        "sha1": "06a073e2f7005eedcfb8ccb011f21f89db9e8e8c",
+        "sha256": "9c7781e6e6a82b1d3a8b0e6ddbe4fdf660c697d3df4305b2065c39c5b33673f8",
+        "sha512": "030ce3935821db56b1727aa790f34e23198ddf3b6ca9db9d56c7a2d1c1d66553d2cb27e9888f44ad2215211569702573967778dd3b0e2de9fd6c490c574a6abe"
+      },
+      "source": "Modrinth",
+      "page": "https://modrinth.com/version/VM4XivJs",
+      "project_id": "1Ro7m06l",
+      "version_id": "VM4XivJs",
+      "mods": [
+        {
+          "id": "titanium",
+          "version": "${file.jarVersion}"
+        }
+      ],
+      "mod_dependencies": {
+        "titanium": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[37,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Modrinth API sha1+sha512 verified; sha256 computed",
+      "url": "https://cdn.modrinth.com/data/1Ro7m06l/versions/VM4XivJs/titanium-1.20.1-3.8.34.jar"
+    },
+    {
+      "name": "L_Ender’s Cataclysm",
+      "filename": "L_Enders_Cataclysm-3.31.jar",
+      "size": 73916104,
+      "hashes": {
+        "sha1": "4f1165cb39521292e826b471b4808bb89f0f4f3f",
+        "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+        "sha512": "0dccedd79e3e555f5a38075612d91aec23e1f6ca674e7637ea88c669095b44554385abb75826dfa5a0170585c6b3c3b6d9465bed049c0186d80f75d88f45c5e8"
+      },
+      "source": "Modrinth",
+      "page": "https://modrinth.com/version/C3H0azzB",
+      "project_id": "46KJle7n",
+      "version_id": "C3H0azzB",
+      "mods": [
+        {
+          "id": "cataclysm",
+          "version": "3.31"
+        }
+      ],
+      "mod_dependencies": {
+        "cataclysm": [
+          {
+            "modId": "lionfishapi",
+            "mandatory": true,
+            "versionRange": "[3.0,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[36.0.42,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Modrinth API sha1+sha512 verified; sha256 computed",
+      "url": "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar"
+    },
+    {
+      "name": "Lionfish API",
+      "filename": "lionfishapi-3.0.jar",
+      "size": 101931,
+      "hashes": {
+        "sha1": "79d0404f87fa066480b18c844c1e0b1c5f5475f9",
+        "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+        "sha512": "a7cf6c9bf27a77b45efe434a166f9c99efdb6db14e5d88ce8417c6364aea9d250a9f43627e9e0ac162e106517fccf51cebb5035852c8449fb7fb299a083770c4"
+      },
+      "source": "Modrinth",
+      "page": "https://modrinth.com/version/CPftDBcY",
+      "project_id": "FoVacERa",
+      "version_id": "CPftDBcY",
+      "mods": [
+        {
+          "id": "lionfishapi",
+          "version": "3.0"
+        }
+      ],
+      "mod_dependencies": {
+        "lionfishapi": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47.0.34,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Modrinth API sha1+sha512 verified; sha256 computed",
+      "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar"
+    },
+    {
+      "name": "Curios API",
+      "filename": "curios-forge-5.14.1+1.20.1.jar",
+      "size": 398066,
+      "hashes": {
+        "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+        "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+        "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87"
+      },
+      "source": "Modrinth",
+      "page": "https://modrinth.com/version/IPQlZkz1",
+      "project_id": "vvuO3ImH",
+      "version_id": "IPQlZkz1",
+      "mods": [
+        {
+          "id": "curios",
+          "version": "${file.jarVersion}"
+        }
+      ],
+      "mod_dependencies": {
+        "curios": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[46,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20,1.21)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Modrinth API sha1+sha512 verified; sha256 computed",
+      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+    },
+    {
+      "name": "YUNG’s Better Dungeons",
+      "filename": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+      "size": 792381,
+      "hashes": {
+        "sha1": "67a9e1c2ff126ab54cea8e0709d178915243039e",
+        "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+        "sha512": "56bd11a7aca3bacb908381a668af8f5b574c5557c21370ace783d637c949802187110a4f5dc26afae4d9af74cdf64cee81d59fac3513a9bec3f921193fc938b8"
+      },
+      "source": "Modrinth",
+      "page": "https://modrinth.com/version/kPiQ6v4q",
+      "project_id": "o1C1Dkj5",
+      "version_id": "kPiQ6v4q",
+      "mods": [
+        {
+          "id": "betterdungeons",
+          "version": "1.20-Forge-4.0.4"
+        }
+      ],
+      "mod_dependencies": {
+        "betterdungeons": [
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20,1.21)"
+          },
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[46.0.2,)"
+          },
+          {
+            "modId": "yungsapi",
+            "versionRange": "[1.20-Forge-4.0.1,)",
+            "mandatory": true,
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Modrinth API sha1+sha512 verified; sha256 computed",
+      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar"
+    },
+    {
+      "name": "The Twilight Forest",
+      "filename": "twilightforest-1.20.1-4.3.2508-universal.jar",
+      "size": 23332091,
+      "hashes": {
+        "sha1": "fa3b506a45d3e9c465551cd533fd50c899496e9f",
+        "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778",
+        "sha512": "340b42ca27cac8c011a97eff5999b675e5f7e13f9d5b035ca94767ce3868d2168dd3ad81448a2d5e7bdf06cf08ed6b4bcf90edf8df68e452d222448868aa6a7c"
+      },
+      "source": "CurseForge",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/5468648",
+      "project_id": "227639",
+      "version_id": "5468648",
+      "mods": [
+        {
+          "id": "twilightforest",
+          "version": "${file.jarVersion}"
+        }
+      ],
+      "mod_dependencies": {
+        "twilightforest": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47.1.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20.1,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Recorded from exact official CurseForge download; hash verified when rebuilding",
+      "url": "https://www.curseforge.com/api/v1/mods/227639/files/5468648/download"
+    },
+    {
+      "name": "FTB Chunks",
+      "filename": "ftb-chunks-forge-2001.3.9.jar",
+      "size": 1160817,
+      "hashes": {
+        "sha1": "f825a9f97817c7d918f4b35078919c59bfbe7123",
+        "sha256": "034f71332ec58a4d3b9fb0a750492aa63ec68e8f0d4f59804d0936cf7c50bbd3",
+        "sha512": "5efbb6dd2d44365bdb7250611a4b38e4868fd040b89bb3e3351845b8c43f9341c7d743b45802e4e07731e1547f08b14187e74606be1dad8296e0c105ca33d9b7"
+      },
+      "source": "CurseForge",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge/files/10218557",
+      "project_id": "314906",
+      "version_id": "10218557",
+      "mods": [
+        {
+          "id": "ftbchunks",
+          "version": "2001.3.9"
+        }
+      ],
+      "mod_dependencies": {
+        "ftbchunks": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47.1.47,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20.1,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "architectury",
+            "mandatory": true,
+            "versionRange": "[9.1.12,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "ftblibrary",
+            "mandatory": true,
+            "versionRange": "[2001.2.9,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "ftbteams",
+            "mandatory": true,
+            "versionRange": "[2001.3.1,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Recorded from exact official CurseForge download; hash verified when rebuilding",
+      "url": "https://www.curseforge.com/api/v1/mods/314906/files/10218557/download"
+    },
+    {
+      "name": "FTB Teams",
+      "filename": "ftb-teams-forge-2001.3.2.jar",
+      "size": 252579,
+      "hashes": {
+        "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e",
+        "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07",
+        "sha512": "45f8980fa1cfcb7cd772f6a03abb0ac680f7c502dc569839e325553dcaa9105148a2c27a214cd1f1131f6b06bca957f8dd01dfb4a1ccb8e13d49502513480cae"
+      },
+      "source": "CurseForge",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/7499810",
+      "project_id": "404468",
+      "version_id": "7499810",
+      "mods": [
+        {
+          "id": "ftbteams",
+          "version": "2001.3.2"
+        }
+      ],
+      "mod_dependencies": {
+        "ftbteams": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47.1.47,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20.1,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "architectury",
+            "mandatory": true,
+            "versionRange": "[9.1.12,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "ftblibrary",
+            "mandatory": true,
+            "versionRange": "[2001.2.0,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Recorded from exact official CurseForge download; hash verified when rebuilding",
+      "url": "https://www.curseforge.com/api/v1/mods/404468/files/7499810/download"
+    },
+    {
+      "name": "FTB Library",
+      "filename": "ftb-library-forge-2001.2.13.jar",
+      "size": 780558,
+      "hashes": {
+        "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e",
+        "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7",
+        "sha512": "433c890fc64b31f140cdb92c6f03f78400bcc105229d1026dbbecb027ff75a8e2f94af5b1eef083d7cf3d37a9afa176731bc59cfeb771d01738353f9f1c113bf"
+      },
+      "source": "CurseForge",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/8226927",
+      "project_id": "404465",
+      "version_id": "8226927",
+      "mods": [
+        {
+          "id": "ftblibrary",
+          "version": "2001.2.13"
+        }
+      ],
+      "mod_dependencies": {
+        "ftblibrary": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47.3,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "architectury",
+            "mandatory": true,
+            "versionRange": "[9.0.8,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "ftbquests",
+            "mandatory": false,
+            "versionRange": "[2001.4.8,)",
+            "ordering": "BEFORE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "hash_provenance": "Recorded from exact official CurseForge download; hash verified when rebuilding",
+      "url": "https://www.curseforge.com/api/v1/mods/404465/files/8226927/download"
+    }
+  ]
+}

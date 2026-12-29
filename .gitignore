@@ -1,0 +1,14 @@
+downloads/
+manual/
+*.part
+*.jar
+*.mrpack
+*.exe
+Jurassic-Industrialization-Setup-linux-amd64
+Jurassic-Industrialization/
+client-local/
+world/
+saves/
+logs/
+crash-reports/
+eula.txt

@@ -1,0 +1,14 @@
+Jurassic Industrialization — verification
+Minecraft 1.20.1 / Forge 47.4.32 / Java 17 recommended.
+Original official server variables.txt and manifest.json agree on Forge 47.4.32. Original official client index had 47.4.29; synchronized client to server.
+100 base client mod JARs + 12 additions = 112.
+81 base server mod JARs + 12 additions = 93.
+All 81 original server JARs agree byte-for-byte with original client overrides or original Modrinth index hashes. All 12 additions agree by hash across both.
+All original server files and client overrides preserved byte-for-byte; original archives unmodified.
+No duplicate Forge mod IDs found in parsed server metadata. All mandatory dependency IDs of additional mods exist in server inventory.
+No EULA accepted; no real user world or personal device touched.
+Actual dedicated-server world startup requires the owner to accept Minecraft EULA; not tested in this verification. SKLauncher Windows UI import was not tested.
+
+Native installer tests: path traversal and Windows reserved paths rejected; original hash and plan verified (112 mods / 98 indexed downloads / 242 overrides); existing destination refused without mutation. All unit tests passed.
+Native Linux install in a new cloud folder completed exit 0. Client 112 JAR, approximately 401 MiB. Independent byte verification against original client index (86 indexed entries), the 242 overrides, and all 12 new add-on lock hashes passed. One fresh official download was performed during this test.
+Windows setup executable is PE32+ x86-64; Linux executable is ELF x86-64. Actual runtime on a Windows machine was not performed. No existing game profile or user device was changed.
